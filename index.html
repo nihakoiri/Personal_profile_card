@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Purna Koiri - Profile Card</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px 16px;
+      font-family: "Trebuchet MS", Verdana, Arial, sans-serif;
+      background-color: #12343b;
+      background-image: radial-gradient(#1e4a53 2px, transparent 2px);
+      background-size: 28px 28px;
+    }
+
+    .card {
+      width: 340px;
+      background-color: #f7fafa;
+      border: 4px solid #ffc845;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 10px 10px 0 #0a2227;
+      text-align: center;
+      color: #12343b;
+    }
+
+    .card-header {
+      height: 120px;
+      background-color: #12343b;
+      background-image: linear-gradient(135deg, #12343b 55%, #1f6f78 100%);
+      padding-top: 14px;
+      box-sizing: border-box;
+    }
+
+    .hole {
+      width: 60px;
+      height: 12px;
+      margin: 0 auto;
+      background-color: #0a2227;
+      border: 2px solid #ffc845;
+      border-radius: 10px;
+    }
+
+    .school {
+      margin: 12px 0 0 0;
+      font-size: 13px;
+      letter-spacing: 1px;
+      color: #ffc845;
+    }
+
+    .photo {
+      position: relative;
+      width: 130px;
+      height: 130px;
+      margin: -62px auto 0 auto;
+      border: 5px solid #f7fafa;
+      border-radius: 50%;
+      background-color: #45ff8f;
+      box-shadow: 0 0 0 4px #1f6f78;
+      overflow: hidden;
+    }
+
+    .photo img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo .initials {
+      line-height: 120px;
+      font-size: 44px;
+      font-weight: bold;
+      color: #12343b;
+    }
+
+    .card-body {
+      padding: 14px 26px 26px 26px;
+    }
+
+    h1 {
+      margin: 8px 0 2px 0;
+      font-size: 30px;
+    }
+
+    .role {
+      margin: 0 0 14px 0;
+      font-size: 15px;
+      font-weight: bold;
+      color: #1f6f78;
+    }
+
+    .intro {
+      margin: 0 0 18px 0;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #3b5358;
+    }
+
+    h2 {
+      margin: 0 0 10px 0;
+      padding-bottom: 6px;
+      font-size: 16px;
+      text-align: left;
+      border-bottom: 3px dotted #ffc845;
+    }
+
+    .education {
+      margin-bottom: 20px;
+    }
+
+    .edu-item {
+      margin-bottom: 10px;
+      padding: 4px 0 4px 14px;
+      border-left: 4px solid #1f6f78;
+      text-align: left;
+    }
+
+    .edu-item strong {
+      display: block;
+      font-size: 14.5px;
+    }
+
+    .edu-item span {
+      font-size: 13px;
+      color: #5a7378;
+    }
+
+    .contact {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      text-align: left;
+    }
+
+    .contact li {
+      margin-bottom: 8px;
+      padding: 9px 12px;
+      font-size: 14px;
+      background-color: #e3f0f0;
+      border-radius: 10px;
+    }
+
+    .contact a {
+      color: #12343b;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .btn {
+      display: block;
+      margin-top: 16px;
+      padding: 12px 0;
+      font-size: 15px;
+      font-weight: bold;
+      color: #293b12;
+      text-decoration: none;
+      background-color: #ff45ff;
+      border: 3px solid #12343b;
+      border-radius: 12px;
+      box-shadow: 4px 4px 0 #12343b;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .btn:hover {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 #12343b;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+    <div class="card-header">
+      <div class="hole"></div>
+      <p class="school">STUDENT PROFILE</p>
+    </div>
+
+    <div class="photo">
+      <span class="initials">PK</span>
+      <img src="photo.jpg" alt="Photo of Purna Koiri" onerror="this.style.display='none'">
+    </div>
+
+    <div class="card-body">
+
+      <h1>Purna Koiri</h1>
+      <p class="role">CSE Student</p>
+      <p class="intro">
+        Hi! I'm a Computer Science and Engineering student at Leading University.
+        I love learning new things, solving problems and turning ideas into
+        web pages with HTML and CSS.
+      </p>
+
+      <div class="education">
+        <h2>Education</h2>
+
+        <div class="edu-item">
+          <strong>B.Sc. in Computer Science &amp; Engineering</strong>
+          <span>Leading University &bull; Present</span>
+        </div>
+
+        <div class="edu-item">
+          <strong>Higher Secondary (HSC)</strong>
+          <span>Dwarika Paul Mohila College</span>
+        </div>
+
+        <div class="edu-item">
+          <strong>Secondary School (SSC)</strong>
+          <span>Saint Martha's High School</span>
+        </div>
+      </div>
+
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li>&#9993; <a href="mailto:nihakoiri6442@gmail.com">nihakoiri6442@gmail.com</a></li>
+        <li>&#9742; <a href="tel:+8801755797997">01755-797997</a></li>
+        <li>&#128205; Sylhet, Bangladesh</li>
+      </ul>
+
+      <a class="btn" href="mailto:nihakoiri6442@gmail.com">Say hello</a>
+
+    </div>
+  </div>
+
+</body>
+</html>
